@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Universal AI Chat</title>
+    
+    <script src="https://cdn.tailwindcss.com?plugins=typography"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        gemini: {
+                            50: '#f8f9fa',
+                            100: '#f1f3f4',
+                            800: '#202124',
+                            900: '#131314',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+    <style>
+        /* Custom scrollbars */
+        ::-webkit-scrollbar { width: 6px; height: 6px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 10px; }
+        .dark ::-webkit-scrollbar-thumb { background: #475569; }
+        
+        /* Markdown Code Blocks Override */
+        .prose pre { background-color: #1e293b !important; color: #f8fafc !important; }
+        .dark .prose pre { background-color: #000000 !important; }
+        
+        /* Loader styles */
+        #loading { transition: opacity 0.3s ease; }
+        .spinner {
+            border: 4px solid rgba(0, 0, 0, 0.1); border-left-color: #3b82f6;
+            border-radius: 50%; width: 40px; height: 40px; animation:
+      
